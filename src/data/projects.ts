@@ -16,6 +16,20 @@ export interface Project {
 
 export const projects: Project[] = [
     {
+        name: "Connect Global",
+        type: "Influencer & Celebrity Management Platform",
+        image: "/assets/images/connect-global.png",
+        description: "A comprehensive influencer and celebrity management platform for talent agencies — covering talent onboarding, profile management, brand deals, campaign management, task workflows, contracts, and payments. Built across three independent apps: public website, admin/manager/influencer dashboard, and backend API.",
+        id: "16",
+        timeLine: "June 2026 - Present",
+        technologies: ["Next.js", "React", "TypeScript", "Node.js", "Express", "PostgreSQL", "Prisma", "Redis", "BullMQ", "Tailwind CSS", "shadcn/ui", "Redux Toolkit"],
+        responsibilities: "Architecting and building the full platform end-to-end: public marketing site, admin/manager/influencer dashboard, and REST API backend. Designed the RBAC system (Super Admin, Content Admin, Finance Admin, Manager, Influencer), profile edit-approval workflow, task management pipeline, brand CRM, and campaign/contract/payment modules.",
+        status: "Ongoing",
+        website: "https://connectglobal.live/en",
+        challenge: "Designing a multi-tenant RBAC system where influencers, managers, and admins each get scoped access — plus a profile edit-approval workflow that keeps public portfolio pages accurate without giving talent direct publish access.",
+        outcome: "Core auth, RBAC, profile management, and task workflow modules are live in development; public talent portfolio pages and dashboard are actively being built out."
+    },
+    {
         name: "Ticket Tomorrow",
         type: "Ticketing Platform",
         image: "https://s3.ap-southeast-1.amazonaws.com/www.cdntickettomorrow.com/public/meta/metaTickettomorrow.jpg.jpeg",
@@ -29,36 +43,20 @@ export const projects: Project[] = [
         challenge: "Building a high-availability ticketing system that handles concurrent ticket purchases without double-selling, while integrating local Bangladeshi payment gateways with full refund flows.",
         outcome: "Reduced page load times by 60% using SSR and AWS CloudFront CDN. Successfully handling thousands of concurrent users during major event launches."
     },
-    /* Hidden: ZodoLive projects
     {
-        name: "ZodoLive",
+        name: "Live Streaming & Entertainment Platform",
         type: "Live Streaming Platform",
-        image: "https://www.zodolive.com/logo.png",
-        description: "A global live streaming and entertainment platform (Android & iOS) enabling creators and influencers to engage with audiences through interactive live sessions, gifting, and real-time interactions.",
+        image: "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800&q=80",
+        description: "A global live streaming and entertainment platform (Android & iOS) enabling creators and influencers to engage audiences through interactive live sessions and real-time gifting. Built the entire admin dashboard and operations backend from scratch, giving operators full visibility and control over thousands of concurrent streams.",
         id: "2",
         timeLine: "2024 - Present",
         technologies: ["Next.js", "React", "Node.js", "TypeScript", "AWS Lambda", "AppSync", "DynamoDB", "PostgreSQL", "S3", "Cognito", "GraphQL", "Agora SDK"],
-        responsibilities: "Built the entire admin dashboard from scratch including real-time statistics, advanced theme management, and full RBAC. Implemented glass UI theme system with dynamic customization. Integrated Agora SDK for live user monitoring. Designed and deployed marketing website end-to-end. Developed automated bot systems for engagement simulation. Built backend services using AWS Lambda and AppSync.",
+        responsibilities: "Built the entire admin dashboard from scratch, including real-time statistics, advanced theme management, and full RBAC with user management (agency/host/reseller) and secure single-device login. Implemented the diamond transaction system (admin → reseller → user), PK battle system, post & story backend services, DynamoDB ↔ PostgreSQL synchronization, and cron-based maintenance jobs. Integrated Agora SDK for live stream monitoring and moderation, and designed and deployed the marketing website end-to-end.",
         status: "Live",
-        website: "https://www.zodolive.com",
-        challenge: "Delivering sub-100ms latency for real-time gifting interactions across global audiences while keeping infrastructure costs manageable.",
-        outcome: "Platform went live with 10,000+ active users. Real-time gifting system processes thousands of transactions per minute with zero downtime."
+        website: "",
+        challenge: "Delivering sub-100ms latency for real-time gifting interactions across global audiences, while giving operators real-time visibility into thousands of concurrent streams and user activities.",
+        outcome: "Platform went live with 10,000+ active users and zero-downtime gifting at scale. Operational response time cut by 45% through real-time dashboards and automated alerting."
     },
-    {
-        name: "Admin Dashboard — ZodoLive",
-        type: "Live Event Platform",
-        image: "https://www.zodolive.com/logo.png",
-        description: "A comprehensive admin dashboard for managing live events, monitoring user activity, managing content, and overseeing the ZodoLive platform's operations. Features include user management (agency/host/reseller), secure single-device login, diamond transaction system, and DynamoDB-PostgreSQL synchronization.",
-        id: "3",
-        timeLine: "January 2024 - Present",
-        technologies: ["React", "Node.js", "TypeScript", "AWS Lambda", "AppSync", "S3", "Cognito", "DynamoDB", "PostgreSQL", "Agora SDK"],
-        responsibilities: "Built responsive frontend with React. Developed user management (agency/host/reseller), secure single-device login system, diamond transaction system (admin → reseller → user), DynamoDB ↔ PostgreSQL synchronization, PK battle system, post & story backend services, cron jobs (VIP expiry, reports, cleanup), purchase flows, user heartbeat system and analytics, and data migration pipelines.",
-        status: "Live",
-        website: "https://www.zlaprit.zodolive.com/home",
-        challenge: "Creating an intuitive dashboard that gives operators real-time visibility into thousands of concurrent streams and user activities.",
-        outcome: "Reduced operational response time by 45% through real-time dashboards and automated alerting systems."
-    },
-    */
     {
         name: "Right Tracks IT",
         type: "Custom Software Development",
@@ -100,20 +98,6 @@ export const projects: Project[] = [
         website: "https://www.wozaif.com/",
         challenge: "Building a multilingual job platform that works seamlessly across Arabic, English, and other Asian languages including RTL layout support.",
         outcome: "Launched in 3 countries with full RTL support. Search performance optimized to under 300ms for complex multi-filter queries."
-    },
-    {
-        name: "Connect Global",
-        type: "Influencer & Celebrity Management Platform",
-        image: "https://www.tickettomorrowcdn.com/public/971e6d00-d46b-4adc-bd40-037e16111229.png",
-        description: "A comprehensive influencer and celebrity management platform for talent agencies — covering talent onboarding, profile management, brand deals, campaign management, task workflows, contracts, and payments. Built across three independent apps: public website, admin/manager/influencer dashboard, and backend API.",
-        id: "16",
-        timeLine: "June 2026 - Present",
-        technologies: ["Next.js", "React", "TypeScript", "Node.js", "Express", "PostgreSQL", "Prisma", "Redis", "BullMQ", "Tailwind CSS", "shadcn/ui", "Redux Toolkit"],
-        responsibilities: "Architecting and building the full platform end-to-end: public marketing site, admin/manager/influencer dashboard, and REST API backend. Designed the RBAC system (Super Admin, Content Admin, Finance Admin, Manager, Influencer), profile edit-approval workflow, task management pipeline, brand CRM, and campaign/contract/payment modules.",
-        status: "Ongoing",
-        website: "https://connectglobal.live/en",
-        challenge: "Designing a multi-tenant RBAC system where influencers, managers, and admins each get scoped access — plus a profile edit-approval workflow that keeps public portfolio pages accurate without giving talent direct publish access.",
-        outcome: "Core auth, RBAC, profile management, and task workflow modules are live in development; public talent portfolio pages and dashboard are actively being built out."
     },
     {
         name: "Pipo Bazar",
