@@ -1,5 +1,6 @@
 "use client";
 import * as React from "react";
+import Image from "next/image";
 import { motion } from "framer-motion";
 
 // "dark"  = dark/black logo — visible in light mode, inverted to white in dark mode
@@ -37,9 +38,12 @@ const PartnerBox: React.FC<PartnerBoxProps> = ({ logoSrc, altText = "Partner log
             {/* Holographic shimmer on hover */}
             <div className="absolute inset-0 holographic-card opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
 
-            <img
+            <Image
                 src={logoSrc}
                 alt={altText}
+                width={160}
+                height={48}
+                loading="lazy"
                 className={`max-w-full max-h-full object-contain relative z-10 transition-all duration-300 ${logoThemeClass[logoTheme]}`}
             />
         </motion.article>

@@ -145,7 +145,6 @@ const PortfolioHeader = () => {
                         {/* 3D Tilt Image */}
                         <motion.section
                             className="w-full lg:w-1/3 flex justify-center"
-                            variants={itemVariants}
                             style={{ y: imageParallaxY }}
                         >
                             <div
@@ -196,6 +195,7 @@ const PortfolioHeader = () => {
                                         src={img}
                                         alt="Asif Ahsan - Senior Software Engineer"
                                         fill
+                                        sizes="(max-width: 1024px) 90vw, 380px"
                                         className="object-cover relative z-10 rounded-xl"
                                         priority
                                     />

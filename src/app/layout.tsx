@@ -13,8 +13,7 @@ import AmbientGlow from "@/components/ui/AmbientGlow";
 import { Analytics } from "@vercel/analytics/react";
 import { FocusModeProvider } from "@/context/FocusMode";
 import FocusAwareShell from "@/components/ui/FocusAwareShell";
-import ChatBot from "@/components/chatbot/ChatBot";
-import TodayInHistory from "@/components/ui/TodayInHistory";
+import DeferredWidgets from "@/components/ui/DeferredWidgets";
 import FirebaseAnalytics from "@/components/analytics/FirebaseAnalytics";
 
 const jetbrainMono = JetBrains_Mono({
@@ -215,8 +214,7 @@ export default function RootLayout({
                     <AmbientGlow />
                     <Analytics />
                     <FirebaseAnalytics />
-                    <ChatBot />
-                    <TodayInHistory />
+                    <DeferredWidgets />
                     <FocusAwareShell
                         navbar={<Navbar/>}
                         footer={<Footer/>}
