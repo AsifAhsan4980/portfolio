@@ -4,7 +4,7 @@ import { useState } from "react";
 
 export default function ShareButtons({ title, slug }: { title: string; slug: string }) {
     const [copied, setCopied] = useState(false);
-    const url = `https://asifahsan.com/blog/${slug}`;
+    const url = `https://www.asifahsan.com/blog/${slug}`;
     const encoded = encodeURIComponent(url);
     const encodedTitle = encodeURIComponent(title);
 

@@ -17,12 +17,12 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
         description: game.description,
         keywords: [...game.keywords, "HTML5 Game", "Browser Game", "React Game", "Asif Ahsan"],
         alternates: {
-            canonical: `https://asifahsan.com/games/${game.slug}`,
+            canonical: `https://www.asifahsan.com/games/${game.slug}`,
         },
         openGraph: {
             title: `${game.title} | Asif Ahsan`,
             description: game.description,
-            url: `https://asifahsan.com/games/${game.slug}`,
+            url: `https://www.asifahsan.com/games/${game.slug}`,
             type: "website",
         },
         twitter: {
@@ -43,7 +43,7 @@ export default async function GamePage({ params }: { params: Promise<{ slug: str
         "@type": "SoftwareApplication",
         name: game.title,
         description: game.description,
-        url: `https://asifahsan.com/games/${game.slug}`,
+        url: `https://www.asifahsan.com/games/${game.slug}`,
         applicationCategory: "GameApplication",
         operatingSystem: "Web Browser",
         offers: {
@@ -54,14 +54,14 @@ export default async function GamePage({ params }: { params: Promise<{ slug: str
         author: {
             "@type": "Person",
             name: "Asif Ahsan",
-            url: "https://asifahsan.com",
+            url: "https://www.asifahsan.com",
         },
         breadcrumb: {
             "@type": "BreadcrumbList",
             itemListElement: [
-                { "@type": "ListItem", position: 1, name: "Home", item: "https://asifahsan.com" },
-                { "@type": "ListItem", position: 2, name: "Games", item: "https://asifahsan.com/games" },
-                { "@type": "ListItem", position: 3, name: game.title, item: `https://asifahsan.com/games/${game.slug}` },
+                { "@type": "ListItem", position: 1, name: "Home", item: "https://www.asifahsan.com" },
+                { "@type": "ListItem", position: 2, name: "Games", item: "https://www.asifahsan.com/games" },
+                { "@type": "ListItem", position: 3, name: game.title, item: `https://www.asifahsan.com/games/${game.slug}` },
             ],
         },
     };

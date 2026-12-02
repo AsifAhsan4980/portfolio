@@ -15,13 +15,13 @@ export const metadata: Metadata = {
         "Asif Ahsan", "React Games",
     ],
     alternates: {
-        canonical: "https://asifahsan.com/games",
+        canonical: "https://www.asifahsan.com/games",
     },
     openGraph: {
         title: "Games | Asif Ahsan",
         description:
             "12 browser games including traditional South Asian classics: Sholo Guti, Bagh-Chal, Baro Guti, Moksha Patam, Pallanguzhi, Ludo — plus Tic-Tac-Toe, Checkers, Snake, 2048, Memory Match, Minesweeper.",
-        url: "https://asifahsan.com/games",
+        url: "https://www.asifahsan.com/games",
         type: "website",
     },
     twitter: {
@@ -43,7 +43,7 @@ export default function GamesPage() {
             "@type": "ListItem",
             position: i + 1,
             name: game.title,
-            url: `https://asifahsan.com/games/${game.slug}`,
+            url: `https://www.asifahsan.com/games/${game.slug}`,
         })),
     };
 

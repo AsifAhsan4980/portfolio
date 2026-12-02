@@ -28,13 +28,13 @@ export const metadata: Metadata = {
         "Redis",
     ],
     alternates: {
-        canonical: "https://asifahsan.com/expertise",
+        canonical: "https://www.asifahsan.com/expertise",
     },
     openGraph: {
         title: "Technical Expertise | Asif Ahsan",
         description:
             "Full-stack technical skills spanning frontend, backend, mobile, cloud, AI, and infrastructure. 6+ years of professional experience across 14 technology categories.",
-        url: "https://asifahsan.com/expertise",
+        url: "https://www.asifahsan.com/expertise",
         type: "website",
     },
     twitter: {

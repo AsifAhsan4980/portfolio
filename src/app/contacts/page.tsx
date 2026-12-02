@@ -15,13 +15,13 @@ export const metadata: Metadata = {
         "Remote Software Engineer",
     ],
     alternates: {
-        canonical: "https://asifahsan.com/contacts",
+        canonical: "https://www.asifahsan.com/contacts",
     },
     openGraph: {
         title: "Contact | Asif Ahsan",
         description:
             "Get in touch — Senior Software Engineer available for full-time roles, freelance projects, and consulting. Based in Dhaka, Bangladesh.",
-        url: "https://asifahsan.com/contacts",
+        url: "https://www.asifahsan.com/contacts",
         type: "website",
     },
     twitter: {

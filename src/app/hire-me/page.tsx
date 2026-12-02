@@ -17,12 +17,12 @@ export const metadata: Metadata = {
         "Software Development Consulting",
     ],
     alternates: {
-        canonical: "https://asifahsan.com/hire-me",
+        canonical: "https://www.asifahsan.com/hire-me",
     },
     openGraph: {
         title: "Hire Me | Asif Ahsan — Senior Software Engineer",
         description: "Senior Software Engineer with 6+ years experience. Available for full-time roles, freelance projects, and technical consulting.",
-        url: "https://asifahsan.com/hire-me",
+        url: "https://www.asifahsan.com/hire-me",
         type: "website",
     },
     twitter: {

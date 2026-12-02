@@ -15,12 +15,12 @@ export const metadata: Metadata = {
         "Asif Ahsan Blog",
     ],
     alternates: {
-        canonical: "https://asifahsan.com/blog",
+        canonical: "https://www.asifahsan.com/blog",
     },
     openGraph: {
         title: "Tech Blog | Asif Ahsan",
         description: "Technical deep dives on full-stack engineering, AWS serverless, WebRTC, AI integration, and modern web development.",
-        url: "https://asifahsan.com/blog",
+        url: "https://www.asifahsan.com/blog",
         type: "website",
     },
     twitter: {

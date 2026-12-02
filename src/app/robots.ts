@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
             allow: '/',
             disallow: '/api/',
         },
-        sitemap: 'https://asifahsan.com/sitemap.xml',
+        sitemap: 'https://www.asifahsan.com/sitemap.xml',
     };
 }

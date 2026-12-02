@@ -17,12 +17,12 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
         description: project.description,
         keywords: [...project.technologies, project.type, "Asif Ahsan", "Portfolio"],
         alternates: {
-            canonical: `https://asifahsan.com/projects/${project.id}`,
+            canonical: `https://www.asifahsan.com/projects/${project.id}`,
         },
         openGraph: {
             title: `${project.name} | Asif Ahsan`,
             description: project.description,
-            url: `https://asifahsan.com/projects/${project.id}`,
+            url: `https://www.asifahsan.com/projects/${project.id}`,
             type: "article",
             images: project.image ? [{ url: project.image, alt: project.name }] : undefined,
         },
@@ -47,20 +47,20 @@ export default async function ProjectCaseStudy({ params }: { params: Promise<{ i
         '@type': 'CreativeWork',
         name: project.name,
         description: project.description,
-        url: project.website || `https://asifahsan.com/projects/${project.id}`,
+        url: project.website || `https://www.asifahsan.com/projects/${project.id}`,
         author: {
             '@type': 'Person',
             name: 'Asif Ahsan',
-            url: 'https://asifahsan.com',
+            url: 'https://www.asifahsan.com',
         },
         image: project.image,
         keywords: project.technologies.join(', '),
         breadcrumb: {
             '@type': 'BreadcrumbList',
             itemListElement: [
-                { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://asifahsan.com' },
-                { '@type': 'ListItem', position: 2, name: 'Projects', item: 'https://asifahsan.com/projects' },
-                { '@type': 'ListItem', position: 3, name: project.name, item: `https://asifahsan.com/projects/${project.id}` },
+                { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.asifahsan.com' },
+                { '@type': 'ListItem', position: 2, name: 'Projects', item: 'https://www.asifahsan.com/projects' },
+                { '@type': 'ListItem', position: 3, name: project.name, item: `https://www.asifahsan.com/projects/${project.id}` },
             ],
         },
     };

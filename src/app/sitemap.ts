@@ -4,7 +4,7 @@ import { blogPosts } from '@/data/blog';
 import { games } from '@/data/games';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-    const baseUrl = 'https://asifahsan.com';
+    const baseUrl = 'https://www.asifahsan.com';
 
     const projectRoutes: MetadataRoute.Sitemap = projects.map((project) => ({
         url: `${baseUrl}/projects/${project.id}`,

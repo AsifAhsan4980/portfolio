@@ -23,14 +23,14 @@ export async function generateMetadata({
         title: post.title,
         description: post.excerpt,
         keywords: [...post.tags, "Asif Ahsan", "Software Engineering", "Technical Blog"],
-        authors: [{ name: "Asif Ahsan", url: "https://asifahsan.com" }],
+        authors: [{ name: "Asif Ahsan", url: "https://www.asifahsan.com" }],
         alternates: {
-            canonical: `https://asifahsan.com/blog/${post.slug}`,
+            canonical: `https://www.asifahsan.com/blog/${post.slug}`,
         },
         openGraph: {
             title: post.title,
             description: post.excerpt,
-            url: `https://asifahsan.com/blog/${post.slug}`,
+            url: `https://www.asifahsan.com/blog/${post.slug}`,
             type: "article",
             authors: ["Asif Ahsan"],
             publishedTime: post.date,
@@ -156,27 +156,27 @@ export default async function BlogPostPage({
         author: {
             '@type': 'Person',
             name: 'Asif Ahsan',
-            url: 'https://asifahsan.com',
+            url: 'https://www.asifahsan.com',
             jobTitle: 'Senior Software Engineer',
         },
         publisher: {
             '@type': 'Person',
             name: 'Asif Ahsan',
-            url: 'https://asifahsan.com',
+            url: 'https://www.asifahsan.com',
         },
         datePublished: post.date,
-        url: `https://asifahsan.com/blog/${post.slug}`,
+        url: `https://www.asifahsan.com/blog/${post.slug}`,
         keywords: post.tags.join(', '),
         mainEntityOfPage: {
             '@type': 'WebPage',
-            '@id': `https://asifahsan.com/blog/${post.slug}`,
+            '@id': `https://www.asifahsan.com/blog/${post.slug}`,
         },
         breadcrumb: {
             '@type': 'BreadcrumbList',
             itemListElement: [
-                { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://asifahsan.com' },
-                { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://asifahsan.com/blog' },
-                { '@type': 'ListItem', position: 3, name: post.title, item: `https://asifahsan.com/blog/${post.slug}` },
+                { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.asifahsan.com' },
+                { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://www.asifahsan.com/blog' },
+                { '@type': 'ListItem', position: 3, name: post.title, item: `https://www.asifahsan.com/blog/${post.slug}` },
             ],
         },
     };

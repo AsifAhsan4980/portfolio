@@ -21,13 +21,13 @@ export const metadata: Metadata = {
         "React Projects",
     ],
     alternates: {
-        canonical: "https://asifahsan.com/projects",
+        canonical: "https://www.asifahsan.com/projects",
     },
     openGraph: {
         title: "Projects | Asif Ahsan",
         description:
             "14+ projects shipped across 5+ countries — live streaming, social media, ticketing, AI, e-commerce, and real-time communication platforms.",
-        url: "https://asifahsan.com/projects",
+        url: "https://www.asifahsan.com/projects",
         type: "website",
     },
     twitter: {
