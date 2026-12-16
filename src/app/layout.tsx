@@ -104,6 +104,9 @@ export const metadata: Metadata = {
             "Senior Software Engineer with 6+ years of experience. Shipped 14+ projects across 5+ countries, impacting 100K+ users. Specialized in scalable distributed systems and cloud-native architectures.",
         images: ["/opengraph-image"],
     },
+    other: {
+        "tiktok-developers-site-verification": "9oMnObqQBayk85ApFZ0cbqIbdjos0brf",
+    },
 };
 
 // JSON-LD structured data for SEO
