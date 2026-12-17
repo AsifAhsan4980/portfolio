@@ -62,14 +62,19 @@ const children = [
     spacing: { after: 40 },
     children: [new TextRun({ text: "Senior Software Engineer (Full Stack)", bold: true, font: FONT, size: 24 })],
   }),
-  contact("📍 Dhaka, Bangladesh · Open to relocation (visa sponsorship required)"),
-  contact("📧 asifahsan727@gmail.com · 🌐 asifahsan.com · 📞 +8801795870994"),
+  contact("Dhaka, Bangladesh · Open to relocation (visa sponsorship required)"),
+  contact("asifahsan727@gmail.com · asifahsan.com · +8801795870994"),
   contact("GitHub: github.com/AsifAhsan4980 · LinkedIn: linkedin.com/in/asif-ahsan-27832012b"),
 
   heading("Profile"),
   bodyPara("Full-stack engineer with 6+ years of experience architecting and delivering scalable systems across social media, fintech, civic tech, AI, e-commerce, and real-time gaming/live-streaming platforms. Shipped 15+ production-grade projects across 5+ countries, impacting 100K+ users, with deep expertise in microservice architecture, AWS serverless, real-time communication (WebRTC/Socket.IO), GraphQL, and modern frontend engineering."),
 
   heading("Experience"),
+
+  jobTitle("Full-Stack Engineer → Technical Project Manager (Promoted) — Maroon Ltd"),
+  jobMeta("Parent company of Ticket Tomorrow & Connect Global · June 2026 – Present"),
+  bullet("Engaged freelance by Maroon Ltd to architect and build Connect Global, an influencer/celebrity management platform, across three independent apps (public site, dashboard, REST API); designed multi-tenant RBAC, talent onboarding, brand CRM, campaign management, and payment modules with real-time notifications (Socket.IO) and background processing (Redis/BullMQ)."),
+  bullet("Promoted to Technical Project Manager (December 2026), now overseeing technical delivery and architecture across Maroon Ltd's two products, Connect Global and Ticket Tomorrow. Live at connectglobal.live and tickettomorrow.com.bd."),
 
   jobTitle("Senior Software Engineer — Right Tracks IT"),
   jobMeta("Dhaka, Bangladesh · 2025 – Present"),
@@ -99,12 +104,6 @@ const children = [
   jobMeta("Dhaka, Bangladesh · 2021"),
   bullet("Developed Pipo Bazar, an in-game top-up marketplace supporting PUBG, Call of Duty, and Clash of Clans, including product listing, cart, checkout, and order fulfillment workflows."),
   bullet("Built backend services for the Azan prayer-time application with REST APIs, an admin dashboard, and push notification infrastructure achieving 98% delivery."),
-
-  jobTitle("Connect Global — Freelance, Client: Maroon Ltd"),
-  jobMeta("Remote · June 2026 – Present"),
-  bullet("Engaged as a freelance full-stack engineer by Maroon Ltd, a brand promotion agency (sister concern of Ticket Tomorrow), to architect and build an influencer and celebrity management platform end-to-end, across three independent apps: public marketing site, admin/manager/influencer dashboard, and REST API backend."),
-  bullet("Designed a multi-tenant RBAC system (Super Admin, Content Admin, Finance Admin, Manager, Influencer) with a profile edit-approval workflow."),
-  bullet("Built talent onboarding, brand CRM, campaign management, task workflows, contracts/e-signatures, and payment/finance modules, with real-time notifications (Socket.IO) and background job processing (Redis/BullMQ). Live at connectglobal.live."),
 
   heading("Notable Personal Projects"),
 

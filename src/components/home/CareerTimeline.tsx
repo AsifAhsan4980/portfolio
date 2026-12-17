@@ -66,6 +66,14 @@ const entries: TimelineEntry[] = [
         tags: ["Next.js", "AWS Lambda", "AppSync", "Agora SDK", "Unity", "Cocos Creator", "AI"],
         highlight: false,
     },
+    {
+        year: "2026–Present",
+        role: "Full-Stack Engineer → Technical Project Manager",
+        company: "Maroon Ltd · Parent company of Ticket Tomorrow & Connect Global",
+        description: "Engaged freelance to architect Connect Global, an influencer and celebrity management platform, end-to-end across three independent apps. Promoted to Technical Project Manager in December 2026, now overseeing technical delivery and architecture across Maroon Ltd's two platforms — Connect Global and Ticket Tomorrow.",
+        tags: ["Next.js", "Node.js", "PostgreSQL", "RBAC", "Redis", "Socket.IO"],
+        highlight: true,
+    },
 ];
 
 const CareerTimeline: React.FC = () => {

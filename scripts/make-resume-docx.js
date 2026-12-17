@@ -57,10 +57,9 @@ const children = [
     spacing: { after: 60 },
     children: [new TextRun({ text: "Senior Software Engineer (Full Stack)", bold: true, font: FONT, size: 25 })],
   }),
-  contact("📍 Mirpur 2, Dhaka, Bangladesh · Open to relocation (visa sponsorship required)"),
-  contact("📧 asifahsan727@gmail.com"),
-  contact("🌐 asifahsan.com"),
-  contact("📞 +8801795870994 (Primary) · +8801685436578 (WhatsApp)"),
+  contact("Mirpur 2, Dhaka, Bangladesh · Open to relocation (visa sponsorship required)"),
+  contact("asifahsan727@gmail.com · asifahsan.com"),
+  contact("+8801795870994 (Primary) · +8801685436578 (WhatsApp)"),
   contact("GitHub: github.com/AsifAhsan4980"),
   contact("LinkedIn: linkedin.com/in/asif-ahsan-27832012b"),
 
@@ -70,6 +69,15 @@ const children = [
   bodyPara("Portfolio & Website: asifahsan.com"),
 
   heading("Experience"),
+
+  jobTitle("Full-Stack Engineer → Technical Project Manager (Promoted) — Maroon Ltd"),
+  jobMeta("Parent company of Ticket Tomorrow & Connect Global · June 2026 – Present"),
+  bullet("Engaged by Maroon Ltd, the parent company behind Ticket Tomorrow and Connect Global, as a freelance full-stack engineer to architect and build Connect Global — an influencer and celebrity management platform — end-to-end, across three independent apps: public marketing site, admin/manager/influencer dashboard, and REST API backend."),
+  bullet("Promoted to Technical Project Manager (December 2026), now overseeing technical delivery and architecture across both Maroon Ltd products — Connect Global and Ticket Tomorrow — coordinating engineering priorities, release planning, and cross-team technical decisions."),
+  bullet("Designed a multi-tenant RBAC system (Super Admin, Content Admin, Finance Admin, Manager, Influencer) with a profile edit-approval workflow that keeps public talent pages accurate without giving talent direct publish access."),
+  bullet("Built talent onboarding, brand CRM, campaign management, task workflows, contracts/e-signatures, and payment/finance modules."),
+  bullet("Implemented real-time notifications with Socket.IO, background job processing with Redis and BullMQ, and OpenSearch-powered search across the platform's backend domain modules."),
+  bullet("Deployed the three-app architecture (Next.js public site, Next.js dashboard, Node.js/Express API) to Cloudflare Pages/Workers and a Dockerized backend on Hetzner, secured behind Cloudflare WAF/Tunnel. Live at connectglobal.live and tickettomorrow.com.bd."),
 
   jobTitle("Senior Software Engineer — Right Tracks IT"),
   jobMeta("Mohakhali DOHS, Dhaka · 2025 – Present"),
@@ -115,16 +123,6 @@ const children = [
   bullet("Implemented product listing systems, cart flows, checkout systems, and order fulfillment workflows."),
   bullet("Built backend services for the Azan prayer-time application with REST APIs and an admin dashboard."),
   bullet("Implemented push notification infrastructure, achieving 98% delivery rate."),
-
-  heading("Freelance Projects"),
-
-  jobTitle("Connect Global (Influencer & Celebrity Management Platform) — Freelance"),
-  jobMeta("Client: Maroon Ltd · June 2026 – Present"),
-  bullet("Engaged as a freelance full-stack engineer by Maroon Ltd, a brand promotion agency (sister concern of Ticket Tomorrow), to architect and build an influencer and celebrity management platform end-to-end, across three independent apps: public marketing site, admin/manager/influencer dashboard, and REST API backend."),
-  bullet("Designed a multi-tenant RBAC system (Super Admin, Content Admin, Finance Admin, Manager, Influencer) with a profile edit-approval workflow that keeps public talent pages accurate without giving talent direct publish access."),
-  bullet("Built talent onboarding, brand CRM, campaign management, task workflows, contracts/e-signatures, and payment/finance modules."),
-  bullet("Implemented real-time notifications with Socket.IO, background job processing with Redis and BullMQ, and OpenSearch-powered search across the platform's backend domain modules."),
-  bullet("Deployed the three-app architecture (Next.js public site, Next.js dashboard, Node.js/Express API) to Cloudflare Pages/Workers and a Dockerized backend on Hetzner. Live at connectglobal.live."),
 
   heading("Personal & Flagship Projects"),
 
