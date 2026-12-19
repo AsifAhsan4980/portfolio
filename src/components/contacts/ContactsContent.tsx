@@ -16,7 +16,7 @@ const contactInfo: ContactInfo = {
         { number: "+8801795870994", isWhatsApp: false },
         { number: "+8801685436578", isWhatsApp: true },
     ],
-    address: "35/c Shah Alibag, Mirpur 1, Dhaka, Bangladesh",
+    address: "48 Borobag, Mirpur 2, Dhaka, Bangladesh",
     socialLinks: [
         { platform: "Facebook",  url: "https://www.facebook.com/asif.ahsan727/",           icon: <FaFacebook size={24} /> },
         { platform: "Instagram", url: "https://www.instagram.com/aragorn_isildurr/",        icon: <FaInstagram size={24} /> },
@@ -175,7 +175,7 @@ export default function ContactsContent() {
                         title="Location map"
                         allowFullScreen
                         referrerPolicy="no-referrer-when-downgrade"
-                        src={`https://www.google.com/maps/embed/v1/place?key=${process.env.NEXT_PUBLIC_GOOGLE_MAPS_EMBED_KEY}&q=Kayenath,Dhaka+Bangladesh`}
+                        src={`https://www.google.com/maps/embed/v1/place?key=${process.env.NEXT_PUBLIC_GOOGLE_MAPS_EMBED_KEY}&q=Z+WELL+Asaf+Moon,Dhaka+Bangladesh`}
                     />
                 </div>
             </motion.div>
